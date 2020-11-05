@@ -1,16 +1,5 @@
-<html><head><title>Example Input Files</title></head><body>
-
-<style>
-h1 {text-align: center;}
-h2 {text-align: center;}
-h3 {text-align: center;}
-</style>
-
 <h1>Example Input Files</h1>
 
-<style>
-h2 {text-align: center;}
-</style>
 
 <h2>Example Input File for "File 1"</h2>
 <p>To understand the construction of the input files, let us take the example of a {Mn<sub>6</sub>} coordination complex shown in the figure below.
