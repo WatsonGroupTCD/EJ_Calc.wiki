@@ -4,7 +4,7 @@
 class="showTip Dirac">Dirac</a>], [<a href="refs.htm#Vanvleck" class="showTip Vanvleck">Vanvleck</a>]</font>  </p> 
 <br>
 
-<font face="Courier New, Courier, monospace" size="-2">&nbsp;&nbsp;&nbsp;&nbsp;</font>H = -2 &sum;<sub>i>j</sub> J<sub>ij</sub>s<sub>i</sub>s<sub>j</sub>	
+<font face="Courier New, Courier, monospace" size="-2">&nbsp;&nbsp;&nbsp;&nbsp;</font>H&#770; = -2 &sum;<sub>i>j</sub> J<sub>ij</sub>s<sub>i</sub>s<sub>j</sub>	
 <p>where the terms have the following meanings:</p>
 <table border="0" cellpadding="2">
 <tr valign="top"><td><p>J<sub>ij</sub></p></td><td>&nbsp;&nbsp;</td>
