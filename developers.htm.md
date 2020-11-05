@@ -1,11 +1,3 @@
-<html><head><title>For Developers</title></head><body>
-
-<style>
-h1 {text-align: center;}
-h2 {text-align: center;}
-h3 {text-align: center;}
-</style>
-
 <h1>For Developers</h1>
 <h2>Workflow</h2>
 <p>Both ej_calc_form before ej_calc are quite similar in their workings. The code, in both cases is divided into 4 modules:</p>
@@ -25,16 +17,6 @@ class="showTip Dirac">Dirac</a>], [<a href="refs.htm#Vanvleck" class="showTip Va
 <h3>init.f90</h3>
 <p>This module defines all the global variables.</p>
 
-<style type="text/css">
-.tg {margin: auto;}
-.tg  {border-collapse:collapse;border-spacing:0;}
-.tg td{border-color:black;border-style:solid;border-width:1px;font-family:Arial, sans-serif;font-size:14px;
-  overflow:hidden;padding:10px 5px;word-break:normal;}
-.tg th{border-color:black;border-style:solid;border-width:1px;font-family:Arial, sans-serif;font-size:14px;
-  font-weight:normal;overflow:hidden;padding:10px 5px;word-break:normal;}
-.tg .tg-amwm{font-weight:bold;text-align:center;vertical-align:top}
-.tg .tg-0lax{text-align:left;vertical-align:top}
-</style>
 <table class="tg">
 <thead>
   <tr>
@@ -79,15 +61,7 @@ class="showTip Dirac">Dirac</a>], [<a href="refs.htm#Vanvleck" class="showTip Va
 </table>
 <br>
 
-<style type="text/css">
-.tg  {border-collapse:collapse;border-spacing:0;}
-.tg td{border-color:black;border-style:solid;border-width:1px;font-family:Arial, sans-serif;font-size:14px;
-  overflow:hidden;padding:10px 5px;word-break:normal;}
-.tg th{border-color:black;border-style:solid;border-width:1px;font-family:Arial, sans-serif;font-size:14px;
-  font-weight:normal;overflow:hidden;padding:10px 5px;word-break:normal;}
-.tg .tg-amwm{font-weight:bold;text-align:center;vertical-align:top}
-.tg .tg-0lax{text-align:left;vertical-align:top}
-</style>
+
 <table class="tg">
 <thead>
   <tr>
@@ -147,15 +121,6 @@ The following subroutines form part of this module:</p>
 <p><b>1.	jvals:</b> This subroutine will determine the S1S2 terms and which of these terms comes under a given j-value.</p>
 <p><b>2.	solv:</b> This subroutine forms all possible sets of equations and solves them. The local variables used in this subroutine are as follows:</p>
 
-<style type="text/css">
-.tg  {border-collapse:collapse;border-spacing:0;}
-.tg td{border-color:black;border-style:solid;border-width:1px;font-family:Arial, sans-serif;font-size:14px;
-  overflow:hidden;padding:10px 5px;word-break:normal;}
-.tg th{border-color:black;border-style:solid;border-width:1px;font-family:Arial, sans-serif;font-size:14px;
-  font-weight:normal;overflow:hidden;padding:10px 5px;word-break:normal;}
-.tg .tg-amwm{font-weight:bold;text-align:center;vertical-align:top}
-.tg .tg-0lax{text-align:left;vertical-align:top}
-</style>
 <table class="tg">
 <thead>
   <tr>
@@ -236,15 +201,7 @@ been determined and considering that this code can still solve ~1,000,000 sets o
 <h3>enrg_frm_jval.f90</h3>
 <p>This module calculates the energy of the spin states using the coupling constants calculated by modul_lib.f90. 
 The main local variables used in this module are as follows:</p>
-<style type="text/css">
-.tg  {border-collapse:collapse;border-spacing:0;}
-.tg td{border-color:black;border-style:solid;border-width:1px;font-family:Arial, sans-serif;font-size:14px;
-  overflow:hidden;padding:10px 5px;word-break:normal;}
-.tg th{border-color:black;border-style:solid;border-width:1px;font-family:Arial, sans-serif;font-size:14px;
-  font-weight:normal;overflow:hidden;padding:10px 5px;word-break:normal;}
-.tg .tg-amwm{font-weight:bold;text-align:center;vertical-align:top}
-.tg .tg-0lax{text-align:left;vertical-align:top}
-</style>
+
 <table class="tg">
 <thead>
   <tr>
@@ -293,15 +250,7 @@ The main local variables used in this module are as follows:</p>
 
 <h3>init.f90</h3>
 <p>This subroutine declares two additional arrays:</p>
-<style type="text/css">
-.tg  {border-collapse:collapse;border-spacing:0;}
-.tg td{border-color:black;border-style:solid;border-width:1px;font-family:Arial, sans-serif;font-size:14px;
-  overflow:hidden;padding:10px 5px;word-break:normal;}
-.tg th{border-color:black;border-style:solid;border-width:1px;font-family:Arial, sans-serif;font-size:14px;
-  font-weight:normal;overflow:hidden;padding:10px 5px;word-break:normal;}
-.tg .tg-amwm{font-weight:bold;text-align:center;vertical-align:top}
-.tg .tg-0lax{text-align:left;vertical-align:top}
-</style>
+
 <table class="tg">
 <thead>
   <tr>
