@@ -1,11 +1,3 @@
-<html><head><title>Basic details</title></head><body>
-
-<style>
-h1 {text-align: center;}
-h2 {text-align: center;}
-h3 {text-align: center;}
-</style>
-
 <h1>Basic Details</h1>
 
 <p>This code has been written in FORTRAN 2008 and has two executables – ej_calc_form and ej_calc. 
