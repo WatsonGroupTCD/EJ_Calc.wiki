@@ -1,5 +1,5 @@
 Welcome to the EJ_Calc wiki!
-<html><head><title>EJ_Calc - Documentation</title></head><body>
+
 
 <h1>EJ_Calc - Documentation</h1>
 <h2>Table of Contents</h2>
