@@ -1,11 +1,3 @@
-<html><head><title>For Users</title></head><body>
-
-<style>
-h1 {text-align: center;}
-h2 {text-align: center;}
-h3 {text-align: center;}
-</style>
-
 <h1>For Users</h1>
 
 
